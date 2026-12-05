@@ -149,7 +149,6 @@ The dashboard compares patient visits across eight age groups to identify demogr
 
 ![image alt](https://github.com/MayankSingh2000/Hospital-Emergency-Room-Dashboard/blob/main/Final_Dashboard_of_Hotel_Emergency_Room.png?raw=true)
 
-```
 
 ## 🚀 Conclusion
 
